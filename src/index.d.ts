@@ -1,15 +1,4 @@
-import type { WebsimSocket as WebsimSocketClass } from "./socket";
+export type { WebsimSocket } from "./websim-socket";
+export type * from "./types";
 
-type WebsimSocketConstructor = typeof WebsimSocketClass;
-
-declare global {
-  interface Window {
-    readonly WebsimSocket: WebsimSocketConstructor;
-  }
-
-  const WebsimSocket: WebsimSocketConstructor;
-}
-
-type WebsimSocket = InstanceType<WebsimSocketConstructor>;
-
-export { WebsimSocket };
+export type * from "./globals";

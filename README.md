@@ -1,3 +1,3 @@
 # @websimai/socket-types
 
-WebsimSocket type declarations
+Type declarations for the `WebsimSocket` class

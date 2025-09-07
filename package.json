@@ -1,20 +1,17 @@
 {
   "name": "@websimai/socket-types",
-  "version": "0.0.1",
-  "description": "WebsimSocket type declarations",
+  "version": "0.0.2",
+  "description": "Type declarations for the `WebsimSocket` class",
   "author": "GameRoMan",
   "license": "MIT",
   "types": "./src/index.d.ts",
   "exports": {
     ".": {
       "types": "./src/index.d.ts"
-    },
-    "./socket": {
-      "types": "./src/socket.d.ts"
     }
   },
   "scripts": {
-    "publish": "bun publish --access public"
+    "npm:publish": "bun publish --access public"
   },
   "keywords": [
     "websim",
