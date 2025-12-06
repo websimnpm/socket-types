@@ -1,3 +1,1 @@
-# @websimai/socket-types
-
-Type declarations for the `WebsimSocket` class
+# Moved to [github.com/websimnpm/websim](https://github.com/websimnpm/websim)
